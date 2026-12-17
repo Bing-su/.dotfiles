@@ -24,11 +24,16 @@
 *.ts            text eol=lf
 *.jsx           text eol=lf
 *.tsx           text eol=lf
+*.res           text eol=lf
+*.resi          text eol=lf
 *.tf            text eol=lf
 *.hcl           text eol=lf
 *.groovy        text eol=lf
 *.rs            text eol=lf
 *.nu            text eol=lf
+*.mbt           text eol=lf
+*.mbtx          text eol=lf
+*.lis           text eol=lf
 
 # ----- Data and Config -----
 *.json          text eol=lf
@@ -44,6 +49,8 @@
 *.csv           text eol=lf
 *.sql           text eol=lf
 *.proto         text eol=lf
+*.lock          text eol=lf
+*.mod           text eol=lf
 
 # ----- Markup and Documentation -----
 *.md            text eol=lf
